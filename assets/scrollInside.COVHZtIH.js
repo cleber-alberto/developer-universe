@@ -1,0 +1,1 @@
+function e(e,t){let n=e.getBoundingClientRect(),r=t.getBoundingClientRect();if(r.top>=n.top&&r.bottom<=n.bottom)return;let i=Math.max(0,(n.height-r.height)/2);e.scrollTop+=r.top-n.top-i}export{e as t};

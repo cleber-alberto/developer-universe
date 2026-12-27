@@ -1,0 +1,1 @@
+function e(t,n){if(Object.is(t,n))return!0;if(typeof t!=`object`||typeof n!=`object`||t===null||n===null)return!1;if(t instanceof Map&&n instanceof Map)return t.size===n.size&&[...t].every(([t,r])=>n.has(t)&&e(r,n.get(t)));let[r,i]=[t,n].map(e=>Object.keys(e));return r.length===i.length&&r.every(r=>r in n&&e(t[r],n[r]))}export{e as t};
