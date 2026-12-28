@@ -1,0 +1,1 @@
+import{l as e}from"./root.CmNWZQaR.js";var t=e();function n({children:e}){return e.split("`").map((e,n)=>n%2==1?(0,t.jsx)(`code`,{className:`rounded-sm bg-primary/10 px-1 font-mono text-[0.9em] break-words`,children:e},n):e)}export{n as t};

@@ -1,1 +1,0 @@
-import{t as e}from"./LessonListPage.CbAczaTa.js";import{t}from"./texts._3wHTKyN.js";import{n,t as r}from"./lessonTexts.Cg2B6OYN.js";import{Lt as i}from"./AppShell.astro_astro_type_script_index_0_lang.LnUuqrJC.js";var a=i();function o(){let{title:i,purpose:o}=t().lessons;return(0,a.jsx)(e,{course:n,title:i,purpose:o,lessonTexts:r()})}export{o as LessonListPage};

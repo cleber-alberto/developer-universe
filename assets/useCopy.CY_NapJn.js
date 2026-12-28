@@ -1,0 +1,1 @@
+import{p as e}from"./AppShell.astro_astro_type_script_index_0_lang.Dfuu4b7y.js";import{r as t}from"./SiteLayout.xIhiK38z.js";function n(){let{t:n}=t(),{show:r}=e();return async function(e,t=n(`tool.copied`)){try{await navigator.clipboard.writeText(e),r({message:t,tone:`success`})}catch{r({message:n(`tool.copyRefused`),tone:`error`})}}}export{n as t};

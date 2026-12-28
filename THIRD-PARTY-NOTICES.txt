@@ -1,4 +1,4 @@
-@astrojs/react-renderer 0.1.5
+@astrojs/react-renderer 0.1.6
 Licence: MIT
 
 MIT License
@@ -107,7 +107,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ================================================================================
 
-framer-motion 15.0.2
+framer-motion 15.0.3
 Licence: MIT
 
 The MIT License (MIT)
@@ -134,7 +134,7 @@ SOFTWARE.
 
 ================================================================================
 
-lucide-react 1.91.0
+lucide-react 1.96.0
 Licence: ISC
 
 ISC License
@@ -183,7 +183,7 @@ SOFTWARE.
 
 ================================================================================
 
-motion-dom 15.0.2
+motion-dom 15.0.3
 Licence: MIT
 
 The MIT License (MIT)
@@ -291,7 +291,7 @@ SOFTWARE.
 
 ================================================================================
 
-react-router 7.18.7
+react-router 7.18.8
 Licence: MIT
 
 MIT License
