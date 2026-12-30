@@ -1,0 +1,1 @@
+import{t as e}from"./SimulationNotice.BM1goQ5f.js";import{t}from"./texts.DoIZIjXp.js";import{t as n}from"./jsx-runtime.WfuNgoPI.js";var r=n();function i(){return(0,r.jsx)(e,{children:t().notice})}export{i as t};
