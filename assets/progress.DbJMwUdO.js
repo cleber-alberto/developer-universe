@@ -1,1 +1,0 @@
-import{x as e,y as t}from"./SiteLayout.xIhiK38z.js";var n=({path:e},t)=>`${e}/${t}`,r=({lessonIds:e},t)=>e.some(e=>e===t);function i(e){try{return JSON.parse(t(e)??`[]`)}catch{return[]}}function a(e){let t=i(e.storageKey);return new Set(Array.isArray(t)?t.filter(t=>r(e,t)):[])}function o({storageKey:t},n){e(t,JSON.stringify([...n]))}export{n as i,o as n,r,a as t};

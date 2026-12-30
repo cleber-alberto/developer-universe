@@ -1,1 +1,0 @@
-import{t as e}from"./LessonListPage.DvSRMg7b.js";import{t}from"./texts.CT8KD1rs.js";import{n,t as r}from"./lessonTexts.C0dN_Ca2.js";import{l as i}from"./root.CmNWZQaR.js";var a=i();function o(){let{title:i,purpose:o}=t().lessons;return(0,a.jsx)(e,{course:n,title:i,purpose:o,lessonTexts:r()})}export{o as LessonListPage};

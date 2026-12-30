@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime.C_36Fl_j.js";import{t}from"./react.opqrY5-L.js";import{t as n}from"./developerI18n.BApsb76w.js";var r=e(t(),1);function i(e){let t=new Map;function i(n){let r=t.get(n)??e[n]();return t.set(n,r),r}return{load:i,useLoaded:()=>(0,r.use)(i((0,r.useDeferredValue)(n().locale)))}}export{i as t};
